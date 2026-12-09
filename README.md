@@ -60,7 +60,7 @@ git push -u origin main
 Choć jak wiadomo powszechnie:
 >Nie popełnia błędów ten kto nic nie robi
 
-to w trakcie przygotowywania nie napotkano na problemy, gdyż wszystkie kroki były dobrze wytłumaczone w podręczniku.
+to w trakcie przygotowywania nie napotkano na problemy, gdyż wszystkie kroki były dobrze wytłumaczone w podręczniku :)
 
 ## Opis trybu scalania gałęzi marketing
 
