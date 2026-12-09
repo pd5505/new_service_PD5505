@@ -1,0 +1,5 @@
+Ankieta dla pacjentów:
+
+1. Czy kiedykolwiek był Pan/Pani poddany diagnostyce w oparciu o sekwencjonowanie genomu?
+2. Czy możliwość skorzystania z takiej diagnostyki wydaje się Pani/Panu atrakcyjna?
+3. Czy ma Pani/Pan obawy dotyczące diagnostyki opartej na sekwencjonowaniu całego genomu?
