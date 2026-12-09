@@ -4,3 +4,9 @@ Opis: Proponowana usługa ma na celu zoptymalizoanie i zintegrowanie dostępnych
 diagnostyki medycznej firm zajmujących się sekwencjonowaniem w celach diagnostycznych 
 dla pacjentów i zdobycie finansowania na rozwój dostępnych paneli diagnostycznych w Polsce,
 zwłaszcza chorób rzadkich, w oparciu o współpracę z NFZ i UE.
+
+Korzyści dla pacjentów:
+- Oszczędność pieniędzy dzięki odpowiednio dobranym technikom sekwencjonowania do podejrzewanej choroby
+- Możliwość głębszego potwierdzenia profilu molekularnego choroby (potwierdzenie wyników sekwencjonowania analizami PCR, lub WB)
+- Szybsza, tańsza i dokładniejsza diagnostyka
+- Możliwość całkowitej refundacji diagnostyki przez NFZ
