@@ -1,0 +1,1 @@
+# Zoptymalizowana usługa sekwencjonowania diagnostycznego
