@@ -50,7 +50,7 @@ Do stworzenia repozytorium wykorzystano kilka poleceń.
 - Aby scalić gałęzie ze sobą będąc na gałęzi main użyto `git merge <nazwa galęzi>`
 - Aby połączyć się z repozytorium na GitHub użyto poleceń
 ```
-git remote add origin git@github.com:pd5505/f.git
+git remote add origin git@github.com:pd5505/new_service_PD5505.git
 git branch -M main
 git push -u origin main
 ```
