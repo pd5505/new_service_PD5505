@@ -1,0 +1,6 @@
+Nazwa usługi: Zoptymalizowana usługa sekwencjonowania diagnostycznego
+
+Opis: Proponowana usługa ma na celu zoptymalizoanie i zintegrowanie dostępnych na rynku
+diagnostyki medycznej firm zajmujących się sekwencjonowaniem w celach diagnostycznych 
+dla pacjentów i zdobycie finansowania na rozwój dostępnych paneli diagnostycznych w Polsce,
+zwłaszcza chorób rzadkich, w oparciu o współpracę z NFZ i UE.
